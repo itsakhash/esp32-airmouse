@@ -11,7 +11,7 @@ constexpr int PIN_BUTTON = 0;           // BOOT button, low when pressed
 constexpr uint8_t MPU_ADDR = 0x68;
 constexpr float GYRO_LSB_PER_DPS = 65.5f;  // +/-500 deg/s range
 constexpr uint32_t PERIOD_US = 10000;   // 100 Hz
-constexpr bool INVERT_Y = true;         // flips vertical cursor movement
+constexpr bool INVERT_Y = false;         // flips vertical cursor movement
 
 USBHIDMouse Mouse;
 airmouse::Pointer pointer(15.0f, 2.0f);  // speed (counts/deg), deadzone (deg/s)
